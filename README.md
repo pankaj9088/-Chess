@@ -1,4 +1,4 @@
-# ♟️ Chess.com Clone — Full-Stack Real-Time Chess Platform
+# ♟️ Chess.com — Full-Stack Real-Time Chess Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![React](https://img.shields.io/badge/Frontend-React_18_%2B_Vite-blue)](https://react.dev/)
