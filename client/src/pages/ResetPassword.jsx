@@ -59,7 +59,7 @@ const ResetPassword = () => {
             <circle cx="50" cy="30" r="14" fill="#1d4ed8"/>
           </svg>
           <h2 className="text-3xl font-extrabold tracking-wider text-white">
-            CHESS<span className="text-blue-500 font-normal text-2xl">.com</span>
+            CHESSMASTER
           </h2>
         </div>
 

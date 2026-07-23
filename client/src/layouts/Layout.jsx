@@ -25,8 +25,8 @@ const Layout = ({ children }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
   const [notifications, setNotifications] = useState([
-    { id: 1, title: 'Welcome to Chess.com!', message: 'Start by playing vs AI or creating a room.', read: false, type: 'info' },
-    { id: 2, title: 'Achievement Unlocked', message: 'Signed up for Chess.com!', read: false, type: 'award' },
+    { id: 1, title: 'Welcome to ChessMaster!', message: 'Start by playing vs AI or creating a room.', read: false, type: 'info' },
+    { id: 2, title: 'Achievement Unlocked', message: 'Signed up for ChessMaster!', read: false, type: 'award' },
     { id: 3, title: 'Daily Puzzle Available', message: 'A new tactics puzzle is ready. Can you solve it?', read: false, type: 'puzzle' }
   ]);
 
@@ -111,8 +111,7 @@ const Layout = ({ children }) => {
             <circle cx="50" cy="30" r="14" fill="#1d4ed8"/>
           </svg>
           <span style={{ fontFamily: 'Georgia, serif', fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.3px' }}>
-            Chess
-            <span style={{ color: '#3b82f6', fontWeight: 400, fontSize: '18px' }}>.com</span>
+            ChessMaster
           </span>
         </div>
 
@@ -189,7 +188,7 @@ const Layout = ({ children }) => {
               <circle cx="50" cy="30" r="14" fill="#1d4ed8"/>
             </svg>
             <span style={{ fontFamily: 'Georgia, serif', fontSize: '18px', fontWeight: 700, color: '#ffffff' }}>
-              Chess<span style={{ color: '#3b82f6', fontWeight: 400, fontSize: '15px' }}>.com</span>
+              ChessMaster
             </span>
           </div>
 
@@ -321,7 +320,7 @@ const Layout = ({ children }) => {
                 <circle cx="50" cy="30" r="14" fill="#1d4ed8"/>
               </svg>
               <span style={{ fontFamily: 'Georgia, serif', fontSize: '20px', fontWeight: 700, color: '#ffffff' }}>
-                Chess<span style={{ color: '#3b82f6', fontWeight: 400, fontSize: '16px' }}>.com</span>
+                ChessMaster
               </span>
             </div>
 

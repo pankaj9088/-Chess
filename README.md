@@ -1,4 +1,4 @@
-# ♟️ Chess.com — Full-Stack Real-Time Chess Platform
+# ♟️ ChessMaster — Full-Stack Real-Time Chess Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![React](https://img.shields.io/badge/Frontend-React_18_%2B_Vite-blue)](https://react.dev/)
@@ -6,7 +6,7 @@
 [![Socket.IO](https://img.shields.io/badge/RealTime-Socket.IO-black)](https://socket.io/)
 [![MongoDB](https://img.shields.io/badge/Database-MongoDB-emerald)](https://www.mongodb.com/)
 
-A feature-complete, modern full-stack web application inspired by **Chess.com**. Includes real-time online multiplayer, Stockfish Wasm AI integration, interactive tactics puzzles, comprehensive post-match game review with centipawn evaluation graphs, customizable board themes, and Web Audio API synthesized sound effects.
+A feature-complete, modern full-stack web application inspired by **ChessMaster**. Includes real-time online multiplayer, Stockfish Wasm AI integration, interactive tactics puzzles, comprehensive post-match game review with centipawn evaluation graphs, customizable board themes, and Web Audio API synthesized sound effects.
 
 ---
 
@@ -36,7 +36,7 @@ A feature-complete, modern full-stack web application inspired by **Chess.com**.
 
 ### 🎨 Custom Chessboard Themes
 - Switch board themes on the fly across all play modes:
-  - 🌲 **Green (Forest)** (Classic Chess.com style)
+  - 🌲 **Green (Forest)** (Classic ChessMaster style)
   - 🪵 **Wood (Classic)**
   - 🌊 **Blue (Ocean)**
   - 🌑 **Slate (Dark)**

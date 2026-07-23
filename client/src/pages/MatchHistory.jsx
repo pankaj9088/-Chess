@@ -76,7 +76,7 @@ const MatchHistory = () => {
   const handleDownloadPgn = (gameObj) => {
     // Generate text/pgn file download
     const element = document.createElement('a');
-    const file = new Blob([gameObj.PGN || `[Event "Chess.com Match"]\n[Result "${gameObj.result}"]\n\n${gameObj.moves.map(m => m.san).join(' ')}`], { type: 'text/plain' });
+    const file = new Blob([gameObj.PGN || `[Event "ChessMaster Match"]\n[Result "${gameObj.result}"]\n\n${gameObj.moves.map(m => m.san).join(' ')}`], { type: 'text/plain' });
     element.href = URL.createObjectURL(file);
     element.download = `match-${gameObj._id}.pgn`;
     document.body.appendChild(element);

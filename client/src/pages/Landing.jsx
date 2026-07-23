@@ -29,7 +29,7 @@ const Landing = () => {
             <circle cx="50" cy="30" r="14" fill="#1d4ed8"/>
           </svg>
           <span style={{ fontFamily: 'Georgia, serif', fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.3px' }}>
-            Chess<span style={{ color: '#3b82f6', fontWeight: 400, fontSize: '18px' }}>.com</span>
+            ChessMaster
           </span>
         </div>
 
@@ -164,7 +164,7 @@ const Landing = () => {
 
       {/* FOOTER */}
       <footer className="py-8 text-center text-xs text-slate-500 border-t border-slate-900 bg-slate-950">
-        <p>© {new Date().getFullYear()} Chess.com. Engineered with React, Node, Socket.IO, and Mongoose.</p>
+        <p>© {new Date().getFullYear()} ChessMaster. Engineered with React, Node, Socket.IO, and Mongoose.</p>
       </footer>
     </div>
   );
